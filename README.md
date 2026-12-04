@@ -1,6 +1,6 @@
 ## Osama Wehbi
 
-PhD candidate in Computer Engineering at Polytechnique Montréal, specialising in AI security, adversarial machine learning and federated learning security.
+PhD in Computer Engineering Awarded with Mention d'excellence (Distinction) at Polytechnique Montréal, specialising in AI security, adversarial machine learning and federated learning security.
 
 My doctoral research, *Detecting and Mitigating Backdoor Attacks in Federated Learning*, develops defences across the whole federated learning lifecycle: pre-training sanitisation of poisoned data, in-training detection and suppression of malicious clients, and post-training removal of backdoors from deployed models without retraining. Alongside this I work on decentralised trust and reputation for federated systems, game-theoretic security mechanisms, and the security of LLM applications and AI agents.
 
